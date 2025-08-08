@@ -12,12 +12,12 @@ export default function StatsTable({ stats }) {
         </TableRow>
       </TableHead>
       <TableBody>
-        {stats.map((url, idx) => (
+        {stats.map((urls, idx) => (
           <TableRow key={idx}>
-            <TableCell>{`http://localhost:3000/${url.shortcode}`}</TableCell>
-            <TableCell>{url.clicks.length}</TableCell>
-            <TableCell>{url.createdAt}</TableCell>
-            <TableCell>{url.expiry}</TableCell>
+            <TableCell>{`http://localhost:3000/${urls.shortcode}`}</TableCell>
+            <TableCell>{urls.clicks.length}</TableCell>
+            <TableCell>{urls.createdAt}</TableCell>
+            <TableCell>{urls.expiry}</TableCell>
           </TableRow>
         ))}
       </TableBody>
